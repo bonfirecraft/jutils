@@ -20,7 +20,7 @@
     This library is a collection of useful stuff that we use repeatedly in our projects.
     - Java 21+ compatible
   </description>
-  <url>https://github.com/BonfireTrunk/jutils</url>
+  <url>https://github.com/bonfirecraft/jutils</url>
 
   <licenses>
     <license>
@@ -35,14 +35,14 @@
       <name>Bonfire Team</name>
       <email>oss@bonfire.today</email>
       <organization>Bonfire</organization>
-      <organizationUrl>https://github.com/BonfireTrunk</organizationUrl>
+      <organizationUrl>https://github.com/bonfirecraft</organizationUrl>
     </developer>
   </developers>
 
   <scm>
-    <connection>scm:git:git://github.com/BonfireTrunk/jutils.git</connection>
-    <developerConnection>scm:git:ssh://github.com/BonfireTrunk/jutils.git</developerConnection>
-    <url>https://github.com/BonfireTrunk/jutils</url>
+    <connection>scm:git:git://github.com/bonfirecraft/jutils.git</connection>
+    <developerConnection>scm:git:ssh://github.com/bonfirecraft/jutils.git</developerConnection>
+    <url>https://github.com/bonfirecraft/jutils</url>
     <tag>HEAD</tag>
   </scm>
 
